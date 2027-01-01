@@ -13,8 +13,9 @@ dependencies = [
     "django-filter (>=26.2,<27.0)",
     "pillow (>=13.0.0,<14.0.0)",
     "drf-spectacular (>=0.30.0,<0.31.0)",
-    "python-dotenv (>=1.2.4,<2.0.0)",
-    "psycopg[binary] (>=3.3.10,<4.0.0)"
+    "python-dotenv (==1.2.5)",
+    "psycopg (==3.3.11)",
+    "djangorestframework-stubs (>=3.18.2,<4.0.0)"
 ]
 
 [tool.poetry]
